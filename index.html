@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Toko Jutsu Legend</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+        }
+        /* Header */
+        .header {
+            background: linear-gradient(to right, red, blue, gold);
+            padding: 20px;
+            text-align: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        /* Navigasi */
+        .nav {
+            display: flex;
+            justify-content: center;
+            background: #333;
+        }
+        .nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .nav a:hover {
+            background: #444;
+        }
+        /* Layout */
+        .container {
+            display: flex;
+        }
+        .sidebar {
+            width: 200px;
+            background: #ff6666;
+            padding: 20px;
+            color: white;
+        }
+        .content {
+            flex: 1;
+            padding: 20px;
+        }
+        /* Kartu Produk */
+        .products {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+            width: 200px;
+            text-align: center;
+            padding: 15px;
+        }
+        .card img {
+            width: 100px;
+            height: 100px;
+        }
+        .card h3 {
+            margin: 10px 0;
+        }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        TOKO JUTSU LEGEND<br>Risma Uchiha
+    </div>
+
+    <!-- Navigasi -->
+    <div class="nav">
+        <a href="#">Beranda</a>
+        <a href="#">Produk</a>
+        <a href="#">Kontak</a>
+    </div>
+
+    <!-- Layout -->
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Naruto Shop</h3>
+            <p>Spesial Jutsu:</p>
+            <ul>
+                <li>Chidori</li>
+                <li>Sharingan Sasuke</li>
+                <li>Kurama</li>
+            </ul>
+        </div>
+
+        <!-- Konten -->
+        <div class="content">
+            <h2>Produk Unggulan</h2>
+            <div class="products">
+                <!-- Card 1 -->
+                <div class="card">
+                    <img src="chidori2.jfif" alt="Chidori">
+                    <h3>Chidori</h3>
+                    <p>Rp 15.000</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card">
+                    <img src="sharingan.png" alt="Sharingan">
+                    <h3>Sharingan Sasuke</h3>
+                    <p>Rp 25.000</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card">
+                    <img src="kurama.jfif" alt="Kurama">
+                    <h3>Kurama (Nine-Tails)</h3>
+                    <p>Rp 30.000</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        Hubungi kami: narutoshop@email.com | 0857-2265-7534
+    </div>
+
+</body>
+</html>
